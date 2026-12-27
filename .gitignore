@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+.venv/
+notebooks/venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and large data
+data/
+*.tar
+*.tar.gz
+*.tar.bz2
+*.jsonl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Temporary files
+quarantine/
+uploads/
+scan_history.json
+
+# Build and package files
+ember/build/
+ember/*.egg-info/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
